@@ -14,7 +14,7 @@ An automated Python (Pandas) and SQLite data reconciliation pipeline that ingest
 ![Top 10 Product Categories](top_categories_chart.png)
 
 ## How to Run Locally
-1. Download the [Olist Brazilian E-Commerce Dataset]([https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/]) and extract the CSVs into `raw_data/`.
+1. Download the [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/) and extract the CSVs into `raw_data/`.
 2. Build the local SQLite database:
 ```bash
 python setup_db.py
