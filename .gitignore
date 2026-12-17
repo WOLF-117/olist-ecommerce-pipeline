@@ -1,0 +1,6 @@
+﻿.venv/
+raw_data/
+*.db
+*.csv
+*.xlsx
+__pycache__/
